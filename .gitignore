@@ -1,0 +1,50 @@
+# =========================
+# Java / Spring Boot
+# =========================
+**/target/
+*.class
+*.jar
+*.war
+
+# Eclipse
+**/.settings/
+**/.classpath
+**/.project
+**/.factorypath
+
+# =========================
+# VS Code
+# =========================
+.vscode/
+
+# =========================
+# Environment and secrets
+# =========================
+.env
+.env.*
+!.env.example
+
+**/application-local.properties
+**/application-prod.properties
+
+**/secrets/
+
+# =========================
+# Logs
+# =========================
+*.log
+logs/
+
+# =========================
+# Operating System
+# =========================
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# =========================
+# Database backup
+# =========================
+database/*.sql
+/backend/.metadata/
+/backend/uploads/

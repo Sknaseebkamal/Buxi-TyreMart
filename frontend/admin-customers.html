@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buxi-TyreMart - Manage Customers</title>
+    <link rel="icon" type="image/png" href="assets/buxi-tyremart-logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="admin-customers-site">
+
+<header>
+    <a class="logo" href="admin.html" aria-label="Buxi-TyreMart admin dashboard">
+        Buxi-TyreMart <span>ADMIN</span>
+    </a>
+
+    <nav aria-label="Admin navigation">
+
+        <a href="index.html">Storefront</a>
+
+        <a href="admin.html" class="admin-nav-current">
+            Back to Admin Section
+        </a>
+
+        <a href="admin-customers.html" aria-current="page">Customers</a>
+
+        <a href="admin-products.html">Products</a>
+
+        <a href="admin-orders.html">Orders</a>
+
+        <a class="admin-logout-link"
+           href="#"
+           onclick="logoutUser(); return false;">
+            Logout <span aria-hidden="true">↗</span>
+        </a>
+
+    </nav>
+</header>
+
+
+<main class="admin-customers-page">
+
+    <section class="admin-customers-intro">
+
+        <p class="admin-customers-eyebrow">
+            BUXI-TYREMART / CUSTOMER ACCOUNTS
+        </p>
+
+        <h1>Manage customers</h1>
+
+        <p>Review registered customer accounts and manage the people who shop with Buxi-TyreMart.        </p>
+
+        <a href="admin.html" class="admin-customers-back">
+            <span aria-hidden="true">←</span>
+            Back to Admin Section
+        </a>
+
+    </section>
+
+
+    <section class="admin-customers-content"
+             aria-label="Customer account management">
+
+        <div class="admin-customers-toolbar">
+
+            <div>
+
+                <p class="admin-customers-section-label">
+                    ACCOUNT DIRECTORY
+                </p>
+
+                <h2>Registered customers</h2>
+
+                <p>Only customer accounts are listed here.</p>
+
+            </div>
+
+            <button
+                id="loadCustomersButton"
+                class="admin-load-customers"
+                type="button">
+
+                <span aria-hidden="true">↻</span>
+                Load customers
+
+            </button>
+
+        </div>
+
+
+        <div id="customersContainer" aria-live="polite">
+
+            <div class="admin-customers-empty">
+
+                <span class="admin-customers-empty-icon" aria-hidden="true">◎</span>
+
+                <h3>Customer directory</h3>
+
+                <p>
+                    Load the latest customer accounts to view their contact information.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <footer class="admin-customers-footer">
+
+        <span>Buxi-TyreMart Admin</span>
+
+        <a href="index.html">
+            Return to storefront <span aria-hidden="true">↗</span>
+        </a>
+
+    </footer>
+
+</main>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

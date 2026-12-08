@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Buxi-TyreMart - Manage Orders</title>
+
+    <link rel="icon" type="image/png" href="assets/buxi-tyremart-logo.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="admin-orders-site">
+
+    <!-- Admin Navigation -->
+    <header>
+
+        <a class="logo" href="admin.html" aria-label="Buxi-TyreMart admin dashboard">
+    Buxi-TyreMart <span>ADMIN</span>
+</a>
+
+        <nav aria-label="Admin navigation">
+
+            <a href="index.html">Storefront</a>
+
+            <a href="admin.html" class="admin-nav-current">
+                Back to Admin Section
+            </a>
+
+            <a href="admin-customers.html">Customers</a>
+
+            <a href="admin-products.html">Products</a>
+
+            <a href="admin-orders.html" aria-current="page">
+                Orders
+            </a>
+
+            <a class="admin-logout-link"
+               href="#"
+               onclick="logoutUser(); return false;">
+                Logout <span aria-hidden="true">↗</span>
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- Main Content -->
+    <main class="admin-orders-page">
+
+        <section class="admin-orders-intro">
+
+            <div>
+
+                <p class="admin-orders-eyebrow">
+    BUXI-TYREMART / CUSTOMER PURCHASES
+</p>
+
+                <h1>Manage orders</h1>
+
+                <p>
+                    Review customer purchases, then open an order to manage
+                    its fulfillment and payment status.
+                </p>
+
+                <a href="admin.html" class="admin-orders-back">
+                    <span aria-hidden="true">←</span>
+                    Back to Admin Section
+                </a>
+
+            </div>
+
+            <span class="admin-orders-mark" aria-hidden="true">
+                03 / 03
+            </span>
+
+        </section>
+
+
+        <section class="admin-orders-content"
+                 aria-label="Customer orders">
+
+            <div class="admin-orders-heading">
+
+                <div>
+
+                    <p class="admin-orders-section-label">
+                        ORDER MANAGEMENT
+                    </p>
+
+                    <h2>All customer orders</h2>
+
+                    <p>
+                        Review orders by date or browse the full order history.
+                    </p>
+
+                </div>
+
+                <span class="admin-orders-heading-icon"
+                      aria-hidden="true">↗</span>
+
+            </div>
+
+            <div class="admin-orders-filter-bar">
+                <div class="admin-order-date-field">
+                    <label for="adminOrderDateFilter">Orders for date</label>
+                    <input
+                        id="adminOrderDateFilter"
+                        type="date"
+                        aria-describedby="adminOrderFilterSummary">
+                </div>
+
+                <button
+                    id="adminShowAllOrdersButton"
+                    class="admin-show-all-orders"
+                    type="button">
+                    Show all orders
+                </button>
+
+                <p id="adminOrderFilterSummary"
+                   class="admin-orders-filter-summary"
+                   role="status"
+                   aria-live="polite">
+                    Loading orders...
+                </p>
+            </div>
+
+            <!-- Orders are loaded by script.js -->
+            <div id="adminOrdersContainer"
+                 class="admin-orders-grid"
+                 aria-live="polite">
+
+                <p class="admin-orders-state">
+                    Loading orders...
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <footer class="admin-orders-footer">
+
+            <span>Buxi-TyreMart Admin</span>
+
+            <a href="index.html">
+                Return to storefront
+                <span aria-hidden="true">↗</span>
+            </a>
+
+        </footer>
+
+    </main>
+
+
+    <!-- Shared JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>

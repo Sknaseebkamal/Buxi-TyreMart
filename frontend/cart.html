@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Buxi-TyreMart - Shopping Cart</title>
+
+<!-- Buxi-TyreMart Browser Icon -->
+<link rel="icon" type="image/png" href="assets/buxi-tyremart-logo.png">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body class="cart-site">
+
+<header>
+    <a class="logo" href="index.html" aria-label="Buxi-TyreMart home">Buxi-TyreMart</a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html">Shop Tyres</a>
+        <a href="orders.html">My Orders</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#contact">Contact</a>
+        <span id="authSection"><a href="login.html">Login</a></span>
+        <a class="nav-cart nav-current" href="cart.html" aria-current="page"><span aria-hidden="true">▣</span> Cart</a>
+    </nav>
+</header>
+
+<main class="cart-page">
+    <section class="cart-intro">
+        <p class="orders-eyebrow">YOUR BUXI-TYREMART CART</p>
+        <h1>Shopping cart</h1>
+        <p>Check your tyre selection and quantities before checkout.</p>
+        <a class="cart-continue-link" href="products.html"><span aria-hidden="true">←</span> Continue shopping</a>
+    </section>
+
+    <div class="cart-content">
+        <section class="cart-products-panel" aria-label="Cart items">
+            <div class="cart-panel-heading">
+                <div>
+                    <h2>Your selection</h2>
+                    <p>Adjust quantities or remove an item.</p>
+                </div>
+                <span class="cart-bag-icon" aria-hidden="true">▣</span>
+            </div>
+            <div id="cartContainer" class="cart-container" aria-live="polite"></div>
+        </section>
+
+        <aside class="cart-summary" aria-label="Cart summary">
+            <p class="cart-summary-eyebrow">ORDER SUMMARY</p>
+            <h2>Cart total</h2>
+            <div class="cart-summary-line">
+                <span>Items</span>
+                <strong id="totalItems">0</strong>
+            </div>
+            <div class="cart-summary-line cart-summary-total">
+                <span>Total</span>
+                <strong>₹<span id="totalPrice">0</span></strong>
+            </div>
+            <p class="cart-summary-note">Shipping and final charges are confirmed at checkout.</p>
+            <div class="cart-actions">
+                <button class="cart-checkout-button" type="button" onclick="checkout()">Proceed to checkout <span aria-hidden="true">→</span></button>
+                <a class="cart-continue-button" href="products.html">Continue shopping</a>
+            </div>
+                    <div class="cart-trust-note">
+    <span aria-hidden="true">✓</span> Secure checkout with your Buxi-TyreMart account
+                    </div>
+        </aside>
+    </div>
+</main>
+
+<script src="script.js"></script>
+</body>
+
+</html>

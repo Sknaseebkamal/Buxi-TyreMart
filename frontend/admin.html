@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buxi-TyreMart - Admin Dashboard</title>
+    <link rel="icon" type="image/png" href="assets/buxi-tyremart-logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="admin-dashboard-site">
+
+<header>
+    <a class="logo" href="admin.html" aria-label="Buxi-TyreMart admin dashboard">
+        Buxi-TyreMart <span>ADMIN</span>
+    </a>
+
+    <nav aria-label="Admin navigation">
+        <a href="index.html">Storefront</a>
+
+        <a href="admin.html"
+           class="admin-nav-current"
+           aria-current="page">
+            Admin Dashboard
+        </a>
+
+        <a href="admin-customers.html">Customers</a>
+        <a href="admin-products.html">Products</a>
+        <a href="admin-orders.html">Orders</a>
+
+        <a class="admin-logout-link"
+           href="#"
+           onclick="logoutUser(); return false;">
+            Logout <span aria-hidden="true">↗</span>
+        </a>
+    </nav>
+</header>
+
+
+<main class="admin-dashboard">
+
+    <section class="admin-welcome">
+        <div>
+            <p class="admin-eyebrow">BUXI-TYREMART / OPERATIONS</p>
+            <h1>Admin dashboard</h1>
+            <p>Manage your store from one place. Choose an area to get started.</p>
+        </div>
+
+        <span class="admin-welcome-mark" aria-hidden="true">BM</span>
+    </section>
+
+
+    <section class="admin-management" aria-labelledby="adminManagementTitle">
+
+        <div class="admin-management-heading">
+            <div>
+                <p class="admin-section-eyebrow">STORE MANAGEMENT</p>
+                <h2 id="adminManagementTitle">Your workspace</h2>
+            </div>
+
+            <p>Manage the key parts of your Buxi-TyreMart store.</p>
+        </div>
+
+
+        <div class="admin-options">
+
+            <!-- CUSTOMERS -->
+
+            <article class="admin-card">
+
+                <div class="admin-card-top">
+                    <span class="admin-card-icon" aria-hidden="true">01</span>
+                    <span class="admin-card-symbol" aria-hidden="true">◎</span>
+                </div>
+
+                <p class="admin-card-kicker">CUSTOMER ACCOUNTS</p>
+
+                <h3>Customers</h3>
+
+                <p class="admin-card-description">
+                    View registered customer accounts and manage customer records.
+                </p>
+
+                <a class="admin-card-action" href="admin-customers.html">
+                    Manage customers <span aria-hidden="true">→</span>
+                </a>
+
+            </article>
+
+
+            <!-- PRODUCTS -->
+
+            <article class="admin-card">
+
+                <div class="admin-card-top">
+                    <span class="admin-card-icon" aria-hidden="true">02</span>
+                    <span class="admin-card-symbol" aria-hidden="true">◉</span>
+                </div>
+
+                <p class="admin-card-kicker">TYRE CATALOGUE</p>
+
+                <h3>Products</h3>
+
+                <p class="admin-card-description">
+                    Add new tyres, update product information, or remove listings.
+                </p>
+
+                <a class="admin-card-action" href="admin-products.html">
+                    Manage products <span aria-hidden="true">→</span>
+                </a>
+
+            </article>
+
+
+            <!-- ORDERS -->
+
+            <article class="admin-card">
+
+                <div class="admin-card-top">
+                    <span class="admin-card-icon" aria-hidden="true">03</span>
+                    <span class="admin-card-symbol" aria-hidden="true">↗</span>
+                </div>
+
+                <p class="admin-card-kicker">CUSTOMER PURCHASES</p>
+
+                <h3>Orders</h3>
+
+                <p class="admin-card-description">
+                    Review customer orders and follow their current status.
+                </p>
+
+                <a class="admin-card-action" href="admin-orders.html">
+                    Manage orders <span aria-hidden="true">→</span>
+                </a>
+
+            </article>
+
+        </div>
+
+    </section>
+
+    <section class="admin-payment-review" aria-labelledby="adminPaymentReviewTitle">
+        <div class="admin-payment-review-heading">
+            <div>
+                <p class="admin-section-eyebrow">CUSTOMER PURCHASES</p>
+                <h2 id="adminPaymentReviewTitle">All orders</h2>
+                <p>Review customer, order, and payment details. Approve or reject eligible UPI payments.</p>
+            </div>
+            <a href="admin-orders.html">View all orders <span aria-hidden="true">→</span></a>
+        </div>
+
+        <div id="adminPaymentReviewContainer" class="admin-payment-review-grid" aria-live="polite">
+            <p class="admin-payment-review-state">Loading orders...</p>
+        </div>
+    </section>
+
+    <footer class="admin-dashboard-footer">
+        <span>Buxi-TyreMart Admin</span>
+
+        <a href="index.html">
+            Return to storefront <span aria-hidden="true">↗</span>
+        </a>
+    </footer>
+
+</main>
+
+
+<script src="script.js"></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const token = localStorage.getItem("tyremartToken");
+    const userData = localStorage.getItem("tyremartUser");
+
+    if (!token || !userData) {
+        document.body.innerHTML = `
+            <section style="text-align:center; padding:50px;">
+                <h2>Access denied. Admin login required.</h2>
+                <a href="login.html">Go to Login</a>
+            </section>
+        `;
+        return;
+    }
+
+    try {
+
+        const user = JSON.parse(userData);
+
+        if (user.role !== "ADMIN") {
+            document.body.innerHTML = `
+                <section style="text-align:center; padding:50px;">
+                    <h2>Access denied. Admin only.</h2>
+                    <a href="index.html">Go to Home</a>
+                </section>
+            `;
+        }
+
+    } catch (error) {
+
+        localStorage.removeItem("tyremartToken");
+        localStorage.removeItem("tyremartUser");
+
+        window.location.href = "login.html";
+    }
+
+});
+</script>
+
+</body>
+</html>

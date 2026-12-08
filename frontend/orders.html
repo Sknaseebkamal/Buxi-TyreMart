@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Buxi-TyreMart - My Orders</title>
+
+    <link rel="icon" type="image/png" href="assets/buxi-tyremart-logo.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="orders-site">
+
+<header>
+    <a class="logo" href="index.html" aria-label="Buxi-TyreMart home">Buxi-TyreMart</a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html">Shop Tyres</a>
+        <a class="nav-current" href="orders.html" aria-current="page">My Orders</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#contact">Contact</a>
+        <span id="authSection">
+            <a href="login.html">Login</a>
+        </span>
+        <a class="nav-cart" href="cart.html"><span aria-hidden="true">▣</span> Cart</a>
+    </nav>
+</header>
+
+<main class="orders-page">
+
+    <section class="orders-intro">
+        <p class="orders-eyebrow">YOUR TYREMART ACCOUNT</p>
+        <h1>My orders</h1>
+        <p>Track your purchases and revisit the details of every order.</p>
+        <a class="orders-shop-link" href="products.html">Continue shopping <span aria-hidden="true">→</span></a>
+    </section>
+
+    <section class="orders-content" aria-label="Your order history">
+        <div class="orders-section-heading">
+            <div>
+    <h2>Order history</h2>
+    <p>Your recent Buxi-TyreMart purchases.</p>
+</div>
+            <span class="orders-heading-icon" aria-hidden="true">↗</span>
+        </div>
+
+        <div id="ordersContainer" aria-live="polite">
+            <p class="orders-state">Loading your orders...</p>
+        </div>
+    </section>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>

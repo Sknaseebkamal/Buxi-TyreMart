@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Buxi-TyreMart - Login</title>
+
+<!-- Buxi-TyreMart Browser Icon -->
+<link rel="icon" type="image/png" href="assets/buxi-tyremart-logo.png">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Navigation -->
+
+    <header>
+
+        <div class="logo">
+            Buxi-TyreMart
+        </div>
+
+        <nav>
+
+            <a href="index.html">Home</a>
+
+            <a href="products.html">Tyres</a>
+
+            <a href="cart.html">🛒 Cart</a>
+
+        </nav>
+
+    </header>
+
+
+    <main class="login-page">
+
+        <section class="login-intro" aria-labelledby="loginIntroTitle">
+
+            <p class="login-eyebrow">TYREMART  YOUR JOURNEY STARTS HERE</p>
+
+            <h1 id="loginIntroTitle">
+                The right tyres.<br>Ready when you are.
+            </h1>
+
+            <p class="login-intro-copy">
+                Sign in to pick up where you left off and keep your orders in one place.
+            </p>
+
+            <div class="login-promise">
+
+                <span class="login-promise-mark" aria-hidden="true">✓</span>
+
+                <div>
+                    <strong>A smoother way to shop</strong>
+                    <span>Browse tyres and manage your orders with ease.</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="login-box" aria-labelledby="loginTitle">
+
+            <div class="login-card-heading">
+
+                <span class="login-card-icon" aria-hidden="true">TM</span>
+
+                <p class="login-eyebrow">WELCOME BACK</p>
+
+                <h2 id="loginTitle">Sign in to TyreMart</h2>
+
+                <p>Enter your account details to continue.</p>
+
+            </div>
+
+
+            <form id="loginForm">
+
+                <label for="loginEmail">Email address</label>
+
+                <input
+                    type="email"
+                    id="loginEmail"
+                    name="email"
+                    placeholder="you@example.com"
+                    autocomplete="username"
+                    required
+                >
+
+
+                <label for="loginPassword">Password</label>
+
+                <input
+                    type="password"
+                    id="loginPassword"
+                    name="password"
+                    placeholder="Enter your password"
+                    autocomplete="current-password"
+                    required
+                >
+
+
+                <button type="submit">
+                    Sign in <span aria-hidden="true">→</span>
+                </button>
+
+            </form>
+
+
+            <p class="login-register">
+                New to TyreMart?
+                <a href="register.html">Create an account</a>
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <dialog class="admin-login-dialog" id="adminLoginDialog" aria-labelledby="adminLoginDialogTitle">
+
+        <span class="admin-login-dialog-icon" aria-hidden="true">TM</span>
+
+        <p class="admin-login-dialog-eyebrow">ADMIN SIGN-IN</p>
+
+        <h2 id="adminLoginDialogTitle">
+            Where would you like to go?
+        </h2>
+
+        <p>
+            Your admin login was successful. Choose whether to open the dashboard now.
+        </p>
+
+        <div class="admin-login-dialog-actions">
+
+            <button type="button" id="openAdminDashboard">
+                Open Admin Dashboard <span aria-hidden="true">→</span>
+            </button>
+
+            <button type="button" id="stayOnLoginPage">
+                Stay on this page
+            </button>
+
+        </div>
+
+    </dialog>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

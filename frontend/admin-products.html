@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buxi-TyreMart - Manage Products</title>
+    <link rel="icon" type="image/png" href="assets/buxi-tyremart-logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="admin-products-site">
+
+<header>
+    <a class="logo" href="admin.html" aria-label="Buxi-TyreMart admin dashboard">
+        Buxi-TyreMart <span>ADMIN</span>
+    </a>
+
+    <nav aria-label="Admin navigation">
+
+        <a href="index.html">Storefront</a>
+
+        <a href="admin.html"
+           class="admin-nav-current"
+           aria-label="Admin Dashboard">
+            Admin Dashboard
+        </a>
+
+        <a href="admin-customers.html">Customers</a>
+
+        <a href="admin-products.html"
+           aria-current="page">
+            Products
+        </a>
+
+        <a href="admin-orders.html">Orders</a>
+
+        <a class="admin-logout-link"
+           href="#"
+           onclick="logoutUser(); return false;">
+            Logout <span aria-hidden="true">↗</span>
+        </a>
+
+    </nav>
+</header>
+
+
+<main class="admin-products-page">
+
+    <section class="admin-products-intro">
+
+        <div>
+
+            <p class="admin-products-eyebrow">BUXI-TYREMART / CATALOGUE</p>
+
+            <h1>Manage products</h1>
+
+            <p>
+                Keep your tyre catalogue accurate, up to date, and ready for customers.
+            </p>
+
+            <a href="admin.html" class="admin-products-back">
+                <span aria-hidden="true">←</span>
+                Admin Dashboard
+            </a>
+
+        </div>
+
+        <span class="admin-products-mark" aria-hidden="true">01 / 03</span>
+
+    </section>
+
+
+    <section class="admin-products-content" aria-label="Product catalogue management">
+
+        <div class="admin-products-toolbar">
+
+            <div>
+
+                <p class="admin-products-section-label">INVENTORY</p>
+
+                <h2>All products</h2>
+
+                <p>Add and maintain the tyres available in your store.</p>
+
+            </div>
+
+            <button
+                class="admin-add-product"
+                type="button"
+                onclick="showAddProductForm()">
+
+                <span aria-hidden="true">+</span> Add product
+
+            </button>
+
+        </div>
+
+
+        <div id="productFormContainer" aria-live="polite"></div>
+
+
+        <div
+            id="adminProductsContainer"
+            class="admin-products-grid"
+            aria-live="polite">
+
+            <p class="admin-products-loading">
+                Loading products...
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <footer class="admin-products-footer">
+
+        <span>Buxi-TyreMart Admin</span>
+
+        <a href="index.html">
+            Return to storefront <span aria-hidden="true">↗</span>
+        </a>
+
+    </footer>
+
+</main>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

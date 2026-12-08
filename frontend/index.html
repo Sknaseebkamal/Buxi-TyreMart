@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#111111">
+    <title>Buxi-TyreMart - Find the Right Tyres</title>
+
+<!-- Website Browser Tab Icon -->
+<link rel="icon" type="image/png" href="assets/buxi-tyremart-logo.png">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="home-page">
+
+    <!-- Navigation Bar -->
+    <header>
+
+        <a class="logo" href="index.html" aria-label="Buxi-TyreMart home">
+            Buxi-TyreMart
+        </a>
+
+        <nav>
+            <a class="nav-current" href="index.html" aria-current="page">Home</a>
+            <a href="products.html">Shop Tyres</a>
+            <a href="orders.html">My Orders</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+
+            <span id="authSection">
+                <a href="login.html">Login</a>
+            </span>
+
+            <!-- Admin Panel: visible only to logged-in administrators -->
+            <a href="admin.html" id="adminPanelLink" hidden>
+                Admin Panel
+            </a>
+
+            <a class="nav-cart" href="cart.html">
+                <span aria-hidden="true">▣</span> Cart
+            </a>
+        </nav>
+
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <p class="hero-kicker"><span></span> CONFIDENCE STARTS AT THE ROAD</p>
+
+            <h1>Find your grip.<br><span>Go further.</span></h1>
+
+            <p class="hero-description">
+                Find dependable tyres for cars, bikes and commercial vehicles.
+                Explore our range and choose the right fit for every journey.
+            </p>
+
+            <div class="hero-actions">
+                <a class="button-primary" href="products.html">Explore tyres <span aria-hidden="true">→</span></a>
+                <a class="button-secondary" href="#categories">Browse categories</a>
+            </div>
+
+            <div class="hero-proof">
+                <span>Built for everyday journeys</span>
+                <span>·</span>
+                <span>Options for every vehicle</span>
+            </div>
+
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+            <div class="hero-visual-glow"></div>
+            <img
+                class="hero-tyre-photo"
+                src="assets/hero-apollo-tyre.png"
+                alt=""
+                fetchpriority="high"
+            >
+        </div>
+
+    </section>
+
+
+    <!-- Categories Section -->
+    <section class="categories" id="categories">
+
+        <div class="section-heading">
+            <div>
+                <p class="section-eyebrow">FIND YOUR FIT</p>
+                <h2>Shop by vehicle</h2>
+            </div>
+            <p>Start with your vehicle type to find tyres made for the way you travel.</p>
+        </div>
+
+        <div class="category-container">
+
+            <div class="category-card category-car">
+
+                <div class="category-icon" aria-hidden="true">
+                    <span>01</span> CAR
+                </div>
+
+                <h3>Car Tyres</h3>
+
+                <p>Comfortable, dependable tyres for daily drives and long road trips.</p>
+
+                <a class="category-link" href="products.html?vehicleType=Car">
+                    Explore car tyres <span aria-hidden="true">→</span>
+                </a>
+
+            </div>
+
+
+            <div class="category-card category-bike">
+
+                <div class="category-icon" aria-hidden="true">
+                    <span>02</span> BIKE
+                </div>
+
+                <h3>Bike Tyres</h3>
+
+                <p>Find the balance of handling, grip and durability for every ride.</p>
+
+                <a class="category-link" href="products.html?vehicleType=Bike">
+                    Explore bike tyres <span aria-hidden="true">→</span>
+                </a>
+
+            </div>
+
+
+            <div class="category-card category-commercial">
+
+                <div class="category-icon" aria-hidden="true">
+                    <span>03</span> COMMERCIAL
+                </div>
+
+                <h3>Commercial Tyres</h3>
+
+                <p>Hard-working options for heavier loads and demanding routes.</p>
+
+                <a class="category-link" href="products.html?vehicleType=truck">
+                    Explore commercial tyres <span aria-hidden="true">→</span>
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Popular Products Section -->
+    <section class="products" id="featured">
+
+        <div class="section-heading">
+            <div>
+                <p class="section-eyebrow">THE TYREMART RANGE</p>
+                <h2>Featured tyres</h2>
+            </div>
+            <a class="text-link" href="products.html">
+                View all tyres <span aria-hidden="true">→</span>
+            </a>
+        </div>
+
+        <div class="product-container" id="homeProductContainer">
+            <p class="home-products-message">Loading available tyres...</p>
+        </div>
+
+    </section>
+
+
+    <!-- About Section -->
+    <section class="about" id="about">
+
+        <div class="about-mark" aria-hidden="true">BM</div>
+
+        <div>
+            <p class="section-eyebrow">MADE FOR THE MILES AHEAD</p>
+            <h2>A better tyre-buying journey.</h2>
+            <p>
+                TyreMart brings together tyres for cars, bikes and commercial
+                vehicles in one easy-to-browse place. Compare the options,
+                find a fit for your needs, and get back to what moves you.
+            </p>
+        </div>
+
+        <a class="button-dark" href="products.html">
+            Find your tyres <span aria-hidden="true">→</span>
+        </a>
+
+    </section>
+
+
+    <!-- Why Choose Us Section -->
+    <section class="why-us">
+
+        <div class="section-heading">
+            <div>
+                <p class="section-eyebrow">A LITTLE MORE PEACE OF MIND</p>
+                <h2>Why choose TyreMart?</h2>
+            </div>
+        </div>
+
+        <div class="why-container">
+
+            <div class="why-card">
+                <div class="why-icon">✓</div>
+                <h3>Quality Products</h3>
+                <p>We provide reliable and high-quality tyres for your vehicle.</p>
+            </div>
+
+            <div class="why-card">
+                <div class="why-icon">₹</div>
+                <h3>Best Prices</h3>
+                <p>Get quality tyres at competitive and affordable prices.</p>
+            </div>
+
+            <div class="why-card">
+                <div class="why-icon">🚚</div>
+                <h3>Fast Delivery</h3>
+                <p>Get your products delivered quickly and safely.</p>
+            </div>
+
+            <div class="why-card">
+                <div class="why-icon">🔒</div>
+                <h3>Secure Shopping</h3>
+                <p>Shop with confidence through our secure platform.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <div class="footer-container">
+
+            <div class="footer-section">
+                <h3>Buxi-TyreMart</h3>
+                <p>Your trusted online platform for quality tyres at the best prices.</p>
+            </div>
+
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="products.html">Tyres</a>
+                <a href="#about">About Us</a>
+                <a href="#contact">Contact Us</a>
+            </div>
+
+            <div class="footer-section">
+                <h3>Customer Service</h3>
+                <a href="#">My Account</a>
+                <a href="orders.html">My Orders</a>
+                <a href="cart.html">Shopping Cart</a>
+                <a href="#">Help & Support</a>
+            </div>
+
+            <div class="footer-section" id="contact">
+                <h3>Contact</h3>
+                <p>📞 +91 9238631458</p>
+                <p>📧 sknaseebkamal@gmail.com</p>
+                <p>📍 Motto,Bhadrak, Odisha</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 TyreMart. All Rights Reserved.</p>
+        </div>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+
+            const adminPanelLink = document.getElementById("adminPanelLink");
+
+            const token = localStorage.getItem("tyremartToken");
+            const userData = localStorage.getItem("tyremartUser");
+
+            if (!adminPanelLink || !token || !userData) {
+                return;
+            }
+
+            try {
+                const user = JSON.parse(userData);
+
+                if (user.role === "ADMIN") {
+                    adminPanelLink.hidden = false;
+                }
+
+            } catch (error) {
+                adminPanelLink.hidden = true;
+            }
+
+        });
+    </script>
+
+</body>
+</html>

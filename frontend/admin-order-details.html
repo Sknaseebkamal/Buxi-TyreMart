@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buxi-TyreMart - Admin Order Details</title>
+    <link rel="icon" type="image/png" href="assets/buxi-tyremart-logo.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="admin-order-details-site">
+
+<header>
+    <a class="logo" href="admin.html" aria-label="Buxi-TyreMart admin dashboard">Buxi-TyreMart <span>ADMIN</span></a>
+
+    <nav aria-label="Admin navigation">
+        <a href="index.html">Storefront</a>
+        <a href="admin.html">Dashboard</a>
+        <a href="admin-customers.html">Customers</a>
+        <a href="admin-products.html">Products</a>
+        <a href="admin-orders.html" class="admin-nav-current">Orders</a>
+        <a class="admin-logout-link" href="#" onclick="logoutUser(); return false;">Logout <span aria-hidden="true">↗</span></a>
+    </nav>
+</header>
+
+<main class="admin-order-details-page">
+    <section class="admin-order-details-intro">
+        <p class="admin-order-details-eyebrow">TYREMART / ORDER MANAGEMENT</p>
+        <h1>Order details</h1>
+        <p>Review the customer purchase and update its fulfillment status.</p>
+        <a href="admin-orders.html" class="admin-order-details-back"><span aria-hidden="true">←</span> Back to all orders</a>
+    </section>
+
+    <div class="admin-order-details-layout">
+        <section id="adminOrderDetails" class="admin-order-summary" aria-label="Order summary" aria-live="polite">
+            <p class="admin-order-details-state">Loading order details...</p>
+        </section>
+
+        <section id="adminStatusContainer" class="admin-status-panel" aria-label="Update order status">
+            <p class="admin-order-details-state">Loading status controls...</p>
+        </section>
+        <!-- PAYMENT MANAGEMENT -->
+<section id="adminPaymentContainer"
+    class="admin-status-panel"
+    aria-label="Payment management">
+
+    <p class="admin-order-details-state">
+        Loading payment details...
+    </p>
+
+</section>
+        <!-- CUSTOMER DELIVERY DETAILS -->
+<section id="adminCustomerDetails"
+    class="admin-order-items-panel"
+    aria-label="Customer delivery details">
+
+    <p class="admin-order-details-state">
+        Loading customer details...
+    </p>
+
+</section>
+
+
+<!-- ORDERED PRODUCTS -->
+<section id="adminOrderItems"
+    class="admin-order-items-panel"
+    aria-label="Products in this order"
+    aria-live="polite">
+
+    <p class="admin-order-details-state">
+        Loading ordered products...
+    </p>
+
+</section>
+    </div>
+
+    <footer class="admin-order-details-footer">
+        <span>Buxi-TyreMart Admin</span>
+        <a href="index.html">Return to storefront <span aria-hidden="true">↗</span></a>
+    </footer>
+</main>
+
+<script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Buxi-TyreMart - Order Details</title>
+
+    <link rel="icon" type="image/png" href="assets/buxi-tyremart-logo.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="order-details-site">
+
+    <header>
+        <a class="logo" href="index.html" aria-label="Buxi-TyreMart home">
+    Buxi-TyreMart
+</a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="products.html">Shop Tyres</a>
+            <a href="orders.html" class="nav-current">My Orders</a>
+            <a href="index.html#about">About</a>
+            <a href="index.html#contact">Contact</a>
+            <span id="authSection">
+                <a href="login.html">Login</a>
+            </span>
+            <a class="nav-cart" href="cart.html"><span aria-hidden="true">▣</span> Cart</a>
+        </nav>
+    </header>
+
+    <main class="order-details-page">
+        <section class="order-details-intro">
+            <p class="order-details-eyebrow">YOUR BUXI-TYREMART ACCOUNT</p>
+            <h1>Order details</h1>
+            <p>Review the status and items included in your Buxi-TyreMart purchase.</p>
+            <a class="order-details-back" href="orders.html"><span aria-hidden="true">←</span> Back to my orders</a>
+        </section>
+
+        <div class="order-details-content">
+            <section id="orderDetails" aria-label="Order summary" aria-live="polite">
+                <p class="order-details-state">Loading order details...</p>
+            </section>
+
+            <section id="orderItems" aria-label="Products in this order" aria-live="polite">
+                <p class="order-details-state">Loading ordered products...</p>
+            </section>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

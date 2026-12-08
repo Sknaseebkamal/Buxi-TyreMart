@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Buxi-TyreMart - Products</title>
+
+<!-- Buxi-TyreMart Browser Icon -->
+<link rel="icon" type="image/png" href="assets/buxi-tyremart-logo.png">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="products-site">
+
+    <!-- NAVIGATION -->
+    <header>
+
+        <div class="logo">
+            Buxi-TyreMart
+        </div>
+
+        <nav id="mainNav">
+
+            <a href="index.html">Home</a>
+            <a href="products.html">Tyres</a>
+            <a href="index.html#about">About</a>
+            <a href="index.html#contact">Contact</a>
+
+            <span id="authSection">
+                <a href="login.html">Login</a>
+            </span>
+
+            <a href="cart.html">🛒 Cart</a>
+
+        </nav>
+
+    </header>
+
+    <!-- PRODUCTS PAGE -->
+    <main class="products-page">
+
+        <section class="products-intro">
+
+            <p class="products-eyebrow">THE TYREMART COLLECTION</p>
+
+            <h1>Find tyres for every mile.</h1>
+
+            <p>Compare the range and find the right fit for your vehicle.</p>
+
+            <div class="products-trust">
+                <span><i aria-hidden="true"></i> Browse by vehicle</span>
+                <span><i aria-hidden="true"></i> Filter by budget</span>
+                <span><i aria-hidden="true"></i> Shop with confidence</span>
+            </div>
+
+        </section>
+
+        <!-- SEARCH AND FILTER -->
+        <section class="products-browser" aria-label="Browse tyres">
+
+            <div class="search-filter">
+
+                <!-- Search -->
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search product name or brand"
+                    aria-label="Search products"
+                    oninput="filterProducts()"
+                >
+
+                <!-- Product Type -->
+                <select
+                    id="productTypeFilter"
+                    aria-label="Filter by product type"
+                    onchange="filterProducts()"
+                >
+                    <option value="all">All Types</option>
+                    <option value="tyre">Tyre</option>
+                    <option value="tube">Tube</option>
+                </select>
+
+                <!-- Searchable Brand -->
+                <input
+                    type="text"
+                    id="brandFilter"
+                    list="brandOptions"
+                    placeholder="Search or select brand"
+                    aria-label="Search by brand"
+                    oninput="filterProducts()"
+                >
+
+                <datalist id="brandOptions">
+                </datalist>
+
+                <!-- Vehicle -->
+                <select
+                    id="vehicleFilter"
+                    aria-label="Filter by vehicle"
+                    onchange="filterProducts()"
+                >
+                    <option value="all">All Vehicles</option>
+                    <option value="car">Car</option>
+                    <option value="bike">Bike</option>
+                    <option value="truck">Truck</option>
+                    <option value="bus">Bus</option>
+                </select>
+
+                <!-- Searchable Size -->
+                <input
+                    type="text"
+                    id="sizeFilter"
+                    list="sizeOptions"
+                    placeholder="Search or select size"
+                    aria-label="Search by tyre size"
+                    oninput="filterProducts()"
+                >
+
+                <datalist id="sizeOptions">
+                </datalist>
+
+                
+                <!-- Reset Filters -->
+                <!-- <button
+                    type="button"
+                    id="resetFiltersButton"
+                    onclick="resetProductFilters()"
+                >
+                    Reset Filters
+                </button> -->
+
+            </div>
+
+            <!-- Product Count -->
+            <div id="productCount" class="product-count"></div>
+
+            <!-- Products Display Area -->
+            <div id="productContainer" class="product-container"></div>
+
+        </section>
+
+    </main>
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
